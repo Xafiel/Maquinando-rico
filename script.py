@@ -1,1 +1,1 @@
-print(¨Empezando suavecito con Git¨)
+print("Empezando suavecito con Git, más bueno")
